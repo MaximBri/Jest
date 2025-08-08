@@ -11,6 +11,7 @@ export const AddButton = ({ onClick, disabled }: Props) => {
       onClick={onClick}
       disabled={disabled}
       data-alt="добавить задачу"
+      aria-label="добавить задачу"
     >
       <img src={AddIcon} alt="Добавить" />
     </button>

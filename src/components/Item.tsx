@@ -7,7 +7,7 @@ type Props = Task & {
 
 export const Item = (props: Props) => {
   return (
-    <li className="item-wrapper">
+    <li className="item-wrapper"  data-testid='task-item'>
       <input
         type="checkbox"
         id={props.id}
